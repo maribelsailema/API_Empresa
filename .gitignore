@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.db
+*.log
+*.cache
+*.dll
+*.exe
+*.pdb
+node_modules/
+appsettings.Development.json
